@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0037/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0037/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 元始天尊說變化空洞妙經
+  date: '2015-08-28 23:35:14.628383'
+  source:
+    repository: kanripo
+    path: KR5a0037
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0037_000-ZTDZ.yaml, hash: 'sha256:3694c5a0c0ad085eca658645db000ef49040629efb0a4872e7292e2557de2652'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0037_000-ZTDZ.markers.yaml, hash: 'sha256:cc288109a0d8cb64fd712f0fbf5b03c498665d92126c393ee6346928c558dceb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0037_SJB_000-010845c
+    span:
+    - body
+    - 0
+    - 1111
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f87f78bed5d8f33305a6e428116d660f2578ed9a19eae23472b985007b6bb27a
